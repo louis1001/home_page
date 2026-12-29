@@ -1,392 +1,437 @@
+<script lang="ts">
+  const printCv = () => {
+    window.print();
+  };
+</script>
+
 <svelte:head>
-    <title>louis1001 - CV</title>
+  <title>Luis González | CV (Senior iOS &amp; Mobile Engineer)</title>
+  <meta
+    name="description"
+    content="Curriculum Vitae of Luis González, Senior iOS and Mobile Engineer with nearly 6 years of production experience in Swift, SwiftUI, UIKit, React Native/Expo, and StoreKit 2."
+  />
 </svelte:head>
-<div id="my-cv">
-  <section id="exporting">
-    <a
-      href="https://github.com/louis1001/home_page/releases/latest/download/luis-gonzalez.pdf"
-      target="_blank"
-    >
-      <span class="embeded-svg"></span> Download as PDF</a
-    >
-    <a
-      href="https://github.com/louis1001/home_page/tree/main/pages/cv/index.vue"
-      target="_blank"
-    >
-      <span class="embeded-svg"></span>
-      Source code
-    </a>
-  </section>
 
-  <header>
-    <div id="name-position">
-      <h1>Luis González</h1>
-      <p id="position">Software Developer</p>
+<div class="cv-shell">
+  <nav class="cv-topbar" aria-label="CV navigation">
+    <a class="back-link" href="/">&larr; louis1001.dev</a>
+    <div class="topbar-actions">
+      <a class="topbar-link" href="https://sofuer.artesanal.dev">Sofuer Artesanal</a>
+      <button type="button" class="print-btn" onclick={printCv}>Print / Save PDF</button>
     </div>
+  </nav>
 
-    <div id="contact-info">
-      <p>Somoto, Nicaragua (GMT-6)</p>
-      <p>(+505) 8232 2324</p>
-      <p><a href="mailto:louis1001dev@gmail.com">louis1001dev@gmail.com</a></p>
-      <p>
-        <a href="https://linkedin.com/in/louis1001"
-          >http://linkedin.com/in/louis1001</a
-        >
-      </p>
-      <p><a href="https://louis1001.dev">http://louis1001.dev</a></p>
-    </div>
-  </header>
+  <article id="my-cv">
+    <header class="cv-header">
+      <div class="identity">
+        <h1>Luis Gonz&aacute;lez</h1>
+        <p class="role">Senior iOS &amp; Mobile Engineer</p>
+      </div>
 
-  <main>
-    <section id="headline">
-      <p>
-        Self-driven developer, with 3 years of experience in developing iOS
-        applications, and their backend, used by a large number of users. I've
-        worked with <code class="technical">UIKit</code> and
-        <code class="technical">SwiftUI</code> as UI frameworks, and my web background
-        helped me build a strong base when it comes to design. I'm proud to say,
-        to this day there hasn't been an interface I couldn't develop, though I'm
-        looking for a challenge. Focused on understanding the core of every technology
-        I use, and applying solid problem solving skills in day to day work. I'm
-        full of ideas and always looking for the next thing to learn.
-      </p>
-    </section>
-
-    <section id="experience">
-      <h2>Experience</h2>
-      <div class="experience-item">
-        <h3>
-          Regxi, iOS developer <span class="detail">(outsourcing company)</span>
-        </h3>
-        <h4>
-          InnoTest <span class="detail">(client)</span>, Mobile and Backend
-          Developer
-          <span class="timespan">— February, 2021 - Present</span>
-        </h4>
+      <address class="contact-info">
+        <p>Nicaragua (CST / UTC-6)</p>
+        <p><a href="mailto:louis1001dev@gmail.com">louis1001dev@gmail.com</a></p>
+        <p><a href="https://sofuer.artesanal.dev">https://sofuer.artesanal.dev</a></p>
+        <p><a href="https://louis1001.dev">https://louis1001.dev</a></p>
         <p>
-          Mobile apps for practicing tests required to work on Spanish state
-          institutions (Oposiciones). They work consuming a
-          <code class="technical">REST API</code> written in
-          <code class="technical">php</code>
-          with <code class="technical">Laravel</code> on the backend, and
-          <code class="technical">CoreData</code> persistence in frontend.
+          <a href="https://github.com/louis1001">github.com/louis1001</a> &middot;
+          <a href="https://linkedin.com/in/louis1001">linkedin.com/in/louis1001</a>
         </p>
-        <p>
-          Tech Stack: <code class="technical">UIKit/SwiftUI</code>,
-          <code class="technical">php</code>,
-          <code class="technical">Laravel</code>,
-          <code class="technical">Firebase</code>,
-          <code class="technical">MySQL</code>,
-          <code class="technical">REST API</code> consumption,
-          <code class="technical">Cocoapods</code>,
-          <code class="technical">Swift Package Manager</code>
-        </p>
-      </div>
-      <div class="experience-item">
-        <h3>
-          Freelance, web developer <span class="timespan"
-            >— January, 2019 - February 2021</span
-          >
-        </h3>
-        <p>
-          As a freelance developer, I built web pages for my clients based on
-          the design they provided. Mostly intranet, company resources. I
-          focused on delivering quality pages, with responsive design and either
-          pure
-          <code class="technical">HTML/CSS</code> or using
-          <code class="technical">VueJS</code> as a UI framework.
-        </p>
-        <h4>
-          eHarvestHub <span class="detail">(client)</span>, Web Developer
-        </h4>
-        <p>
-          A landing page for the company, they gave me the design and an idea of
-          the desired animations. I offered to deliver it in 2 weeks, which
-          apparently was faster than the previous developer had taken without
-          finishing. I delivered it in 1 week.
-        </p>
-        <p>
-          Tech Stack: <code class="technical">JavaScript</code>,
-          <code class="technical">Html</code>,
-          <code class="technical">CSS</code>,
-          <code class="technical">JQuery</code>,
-          <code class="technical">ScrollRevealJS</code>
-        </p>
-      </div>
-    </section>
-    <section id="skills">
-      <h2>Skills</h2>
-      <div class="skill-item">
-        <h3>Programming Languages</h3>
-        <p class="skill-element">
-          <code class="technical">Swift</code>
-        </p>
-        <p class="skill-element">
-          <code class="technical">JavaScript</code>;
-        </p>
-        <p class="skill-element">
-          <code class="technical">php</code>;
-        </p>
-        <p class="skill-element">
-          <code class="technical">C++</code>;
-        </p>
-        <p class="skill-element">
-          <code class="technical">Objective-C</code>;
-        </p>
-      </div>
+      </address>
+    </header>
 
-      <div class="skill-item">
-        <h3>Framework Tools</h3>
-        <p class="skill-element">
-          <code class="technical">SwiftUI</code>,
-          <code class="technical">UIKit</code>,
-          <code class="technical">VueJS</code>,
-          <code class="technical">Laravel</code>,
-          <code class="technical">Firebase</code>
-        </p>
-      </div>
-
-      <div class="skill-item">
-        <h3>Tools</h3>
-        <p class="skill-element">
-          Xcode (and, Instruments, Organizer, etc); Visual Studio Code; Postman;<br
-          />
-          <em>Figma</em>; AdobeXD; <em>Jira</em>; Github/BitBucket
-        </p>
-      </div>
-
-      <div class="skill-item">
-        <h3>Agile</h3>
-        <p class="skill-element">Scrum</p>
-      </div>
-
-      <div class="skill-item">
-        <h3>Languages</h3>
-        <p class="skill-element">
-          <span class="skill-level">Advanced:</span>
-          English
-        </p>
-        <p class="skill-element">
-          <span class="skill-level">Native:</span>
-          Spanish
-        </p>
-        <p class="skill-element">
-          <span class="skill-level">Intermediate:</span>
-          French
-        </p>
-      </div>
-    </section>
-    <section id="education">
-      <h2>Education</h2>
-
-      <div class="education-item">
-        <h3>Universidad Nacional de Ingeniería (UNI)</h3>
+    <main>
+      <section class="summary" aria-labelledby="summary-heading">
+        <h2 id="summary-heading" class="sr-only">Summary</h2>
         <p>
-          - Estelí, Nicaragua.
-          <span class="education-details"
-            >Graduate, Computer Systems Engineering, December 2020</span
-          >
+          Senior iOS and mobile engineer with nearly 6 years of production experience (since early
+          2021) building native <code>Swift</code> / <code>SwiftUI</code> / <code>UIKit</code>
+          applications, <code>React Native / Expo</code> products, and backend integrations.
+          Experienced across local-first persistence, <code>StoreKit 2</code> and
+          <code>RevenueCat</code> monetization, App Store release compliance, and remote agile
+          delivery in US Central Time.
         </p>
-      </div>
-    </section>
-  </main>
+      </section>
+
+      <section aria-labelledby="experience-heading">
+        <h2 id="experience-heading">Experience</h2>
+
+        <div class="experience-item">
+          <div class="item-head">
+            <h3>Founder &amp; Senior Mobile Engineer, Sofuer Artesanal</h3>
+            <span class="timespan">Independent Apps &amp; Consulting</span>
+          </div>
+          <p>
+            Design, build, and ship independent iOS applications on the App Store, including
+            <strong>Hangul Practice</strong> (native SwiftUI / SwiftData across 6 locales),
+            <strong>Thai Script Practice</strong> (native SwiftUI), and
+            <strong>Cobrita</strong> (local-first React Native / Expo with SQLite). Also partner
+            directly with founders and small web studios on App Store rejection unblocks,
+            StoreKit 2 / RevenueCat paywall integrations, hybrid native shells, and release
+            automation.
+          </p>
+          <p class="stack">
+            <strong>Stack:</strong>
+            <code>Swift</code>, <code>SwiftUI</code>, <code>SwiftData</code>,
+            <code>StoreKit 2</code>, <code>RevenueCat</code>, <code>React Native / Expo</code>,
+            <code>Capacitor / WKWebView</code>, <code>Supabase</code>, <code>Fastlane</code>,
+            <code>App Store Connect</code>
+          </p>
+        </div>
+
+        <div class="experience-item">
+          <div class="item-head">
+            <h3>Senior iOS Engineer, Remote Engineering Consulting</h3>
+            <span class="timespan">July 2024 - Present</span>
+          </div>
+          <p>
+            Full-cycle iOS feature development, architecture maintenance, and release quality for
+            large-scale consumer mobile applications within distributed Scrum teams. Collaborate
+            directly with product, design, QA, and backend engineers across US timezones.
+          </p>
+          <p class="stack">
+            <strong>Stack:</strong>
+            <code>Swift</code>, <code>SwiftUI</code>, <code>UIKit</code>,
+            <code>Swift Concurrency</code>, <code>REST APIs</code>, <code>Git</code>,
+            <code>CI/CD</code>
+          </p>
+        </div>
+
+        <div class="experience-item">
+          <div class="item-head">
+            <h3>Regxi (Client: InnoTest), iOS &amp; Backend Developer</h3>
+            <span class="timespan">February 2021 - July 2024</span>
+          </div>
+          <p>
+            Developed and maintained production iOS exam-preparation applications used by tens of
+            thousands of candidates for Spanish public-sector exams (Oposiciones), alongside
+            supporting REST API backend services and offline-capable CoreData persistence.
+          </p>
+          <p class="stack">
+            <strong>Stack:</strong>
+            <code>UIKit</code>, <code>SwiftUI</code>, <code>CoreData</code>,
+            <code>PHP</code>, <code>Laravel</code>, <code>MySQL</code>,
+            <code>Firebase</code>, <code>CocoaPods</code>, <code>Swift Package Manager</code>
+          </p>
+        </div>
+
+        <div class="experience-item">
+          <div class="item-head">
+            <h3>Freelance Web Developer</h3>
+            <span class="timespan">January 2019 - February 2021</span>
+          </div>
+          <p>
+            Delivered responsive web applications, internal company tools, and client landing pages
+            (including eHarvestHub) directly from design specs using semantic HTML, CSS, JavaScript,
+            and Vue.js.
+          </p>
+          <p class="stack">
+            <strong>Stack:</strong>
+            <code>JavaScript</code>, <code>Vue.js</code>, <code>HTML</code>, <code>CSS</code>
+          </p>
+        </div>
+      </section>
+
+      <section aria-labelledby="skills-heading">
+        <h2 id="skills-heading">Skills</h2>
+        <div class="skills-grid">
+          <p>
+            <strong>Languages:</strong> <code>Swift</code>, <code>TypeScript</code>,
+            <code>JavaScript</code>, <code>PHP</code>, <code>Objective-C</code>, <code>C++</code>
+          </p>
+          <p>
+            <strong>Mobile &amp; Monetization:</strong> <code>SwiftUI</code>, <code>UIKit</code>,
+            <code>SwiftData</code>, <code>CoreData</code>, <code>StoreKit 2</code>,
+            <code>RevenueCat</code>, <code>React Native</code>, <code>Expo</code>,
+            <code>Capacitor</code>
+          </p>
+          <p>
+            <strong>Backend &amp; Tooling:</strong> <code>Supabase</code>, <code>Laravel</code>,
+            <code>SQLite</code>, <code>Firebase</code>, <code>Xcode / Instruments</code>,
+            <code>Fastlane</code>, <code>GitHub Actions</code>, <code>Figma</code>
+          </p>
+          <p>
+            <strong>Spoken Languages:</strong> English (Fluent), Spanish (Native), French
+            (Intermediate)
+          </p>
+        </div>
+      </section>
+
+      <section aria-labelledby="education-heading">
+        <h2 id="education-heading">Education</h2>
+        <div class="education-item">
+          <div class="item-head">
+            <h3>Universidad Nacional de Ingenier&iacute;a (UNI)</h3>
+            <span class="timespan">Estel&iacute;, Nicaragua</span>
+          </div>
+          <p>Computer Systems Engineering</p>
+        </div>
+      </section>
+    </main>
+  </article>
 </div>
 
-<style lang='sass'>
-$titles-outset: .2rem
+<style lang="scss">
+  :global(body) {
+    margin: 0;
+    background: #faf7f2;
+    color: #1c1917;
+    font-family: 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+    line-height: 1.6;
+    -webkit-font-smoothing: antialiased;
+  }
 
-:root
-  --background-col: rgb(19, 19, 22)
-  --main-col: rgb(219, 151, 95)
-  --sub-heading-col: #bbb
-  --sec-heading-darker-col: rgb(71, 120, 183)
-  --link-col: rgb(100, 123, 224)
+  *,
+  *::before,
+  *::after {
+    box-sizing: border-box;
+  }
 
-// This add a little breathing room to the text
-*
-  letter-spacing: 0.05em
+  .sr-only {
+    position: absolute;
+    width: 1px;
+    height: 1px;
+    padding: 0;
+    margin: -1px;
+    overflow: hidden;
+    clip: rect(0, 0, 0, 0);
+    white-space: nowrap;
+    border: 0;
+  }
 
-p
-  line-height: 1.24em
+  .cv-shell {
+    min-block-size: 100dvh;
+    padding-block-end: 4rem;
+  }
 
-#exporting
-  position: fixed
-  bottom: 0
-  left: 0
-  display: flex
-  flex-direction: column
-  gap: .5rem
+  .cv-topbar {
+    max-inline-size: 52rem;
+    margin-inline: auto;
+    padding: 1rem 1.25rem;
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    justify-content: space-between;
+    gap: 0.75rem 1rem;
+    border-bottom: 1px solid #e2d8c8;
+  }
 
-  a
-    text-decoration: none
-    display: block
-    padding: .5rem
-    background: #eee
-    border-radius: 5px
-    white-space: nowrap
+  .back-link,
+  .topbar-link {
+    font-size: 0.9rem;
+    font-weight: 500;
+    color: #7c2d2d;
+    text-decoration: none;
+  }
 
-    *
-      vertical-align: bottom
+  .back-link:hover,
+  .back-link:focus-visible,
+  .topbar-link:hover,
+  .topbar-link:focus-visible {
+    text-decoration: underline;
+    text-underline-offset: 0.25em;
+  }
 
-.embeded-svg
-  svg
-    width: 1.5em
-    height: 1.5em
-    vertical-align: middle
+  .topbar-actions {
+    display: flex;
+    align-items: center;
+    gap: 1rem;
+  }
 
-html
-  font-size: 9pt
-p, div, section
-  margin: 0
-  margin-top: .4em
+  .print-btn {
+    padding: 0.48rem 0.95rem;
+    border: 1px solid #7c2d2d;
+    border-radius: 0.45rem;
+    background: #7c2d2d;
+    color: #faf7f2;
+    font: inherit;
+    font-size: 0.86rem;
+    font-weight: 500;
+    cursor: pointer;
+  }
 
-section
-  margin: 1.5em 0
-  padding-left: $titles-outset
+  .print-btn:hover,
+  .print-btn:focus-visible {
+    background: #632222;
+  }
 
-#my-cv
-  font-family: 'Verdana', sans-serif
-  --main-color: var(--main-col)
-  max-width: 530pt
-  margin: 0 auto
+  #my-cv {
+    max-inline-size: 52rem;
+    margin-inline: auto;
+    padding: 2.25rem 1.25rem 0;
+  }
 
-em
-  text-decoration: underline
-  font-style: normal
+  .cv-header {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-between;
+    align-items: flex-start;
+    gap: 1rem 2rem;
+    padding-block-end: 1.35rem;
+    border-bottom: 2px solid #7c2d2d;
+  }
 
-h1, h2, h3, h4, h5
-  color: var(--main-color)
-  margin: 0
-  margin-bottom: .2em
+  h1 {
+    margin: 0;
+    font-family: 'Newsreader', Georgia, serif;
+    font-size: clamp(2rem, 1.5rem + 2vw, 2.75rem);
+    font-weight: 500;
+    line-height: 1.1;
+    color: #7c2d2d;
+  }
 
-  .detail
-    font-weight: normal
+  .role {
+    margin: 0.35rem 0 0;
+    font-size: 1.05rem;
+    font-weight: 500;
+    color: #57534e;
+  }
 
-h1
-  font-size: 2.05rem
+  .contact-info {
+    font-style: normal;
+    font-size: 0.9rem;
+    color: #57534e;
+    text-align: right;
+  }
 
-h2
-  font-size: 1.2rem
-  margin-left: calc($titles-outset * -1)
-  text-transform: uppercase
+  .contact-info p {
+    margin: 0.15rem 0;
+  }
 
-h3, h4, h5
-  font-size: 1rem
-  margin-left: 1em
+  .contact-info a {
+    color: #7c2d2d;
+    text-decoration: none;
+  }
 
+  .contact-info a:hover,
+  .contact-info a:focus-visible {
+    text-decoration: underline;
+  }
 
-ul
-  margin-block: 0
-  padding-left: 3rem
+  section {
+    margin-block: 1.85rem;
+  }
 
-  li
-    margin-bottom: .5rem
+  .summary p {
+    margin: 0;
+    font-size: 1rem;
+    color: #1c1917;
+  }
 
-code.technical
-  padding-inline: .3rem
-  background: var(--sub-heading-col)
-  border-radius: .3rem
-  font-family: Courier, monospace
-  white-space: nowrap
-  color: var(--sec-heading-darker-col)
+  h2 {
+    margin: 0 0 1rem;
+    font-family: 'JetBrains Mono', ui-monospace, monospace;
+    font-size: 0.85rem;
+    font-weight: 500;
+    letter-spacing: 0.12em;
+    text-transform: uppercase;
+    color: #7c2d2d;
+    border-bottom: 1px solid #e2d8c8;
+    padding-block-end: 0.4rem;
+  }
 
-.experience-item
-  padding-bottom: 1em
+  .experience-item {
+    margin-block-end: 1.45rem;
+  }
 
-$header-overflow: 2rem
-header
-  display: flex
-  justify-content: space-between
-  border-bottom: 4px solid var(--main-color)
-  margin: 0 calc($header-overflow * -1)
-  padding: 0 $header-overflow
-  padding-bottom: .7em
+  .experience-item:last-child {
+    margin-block-end: 0;
+  }
 
-  h1, p
-    margin: 0
+  .item-head {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-between;
+    align-items: baseline;
+    gap: 0.25rem 1rem;
+    margin-block-end: 0.4rem;
+  }
 
-  #contact-info
-    text-align: right
-    font-style: italic
-    font-size: 10pt
+  h3 {
+    margin: 0;
+    font-family: 'Newsreader', Georgia, serif;
+    font-size: 1.2rem;
+    font-weight: 500;
+    color: #1c1917;
+  }
 
-    p
-        padding: 0
+  .timespan {
+    font-family: 'JetBrains Mono', ui-monospace, monospace;
+    font-size: 0.8rem;
+    color: #57534e;
+  }
 
-.timespan
-  font-weight: normal
-  color: var(--sub-heading-col)
-  font-style: italic
+  p {
+    margin: 0.4rem 0;
+    font-size: 0.95rem;
+    color: #292524;
+  }
 
-#skills, #education
-  h3
-    &:after
-      content: ":"
+  .stack {
+    font-size: 0.88rem;
+    color: #57534e;
+  }
 
-.skill-item>*, .education-item>*
-  display: inline
+  code {
+    padding: 0.08rem 0.35rem;
+    border-radius: 0.3rem;
+    background: #f2ece1;
+    color: #7c2d2d;
+    font-family: 'JetBrains Mono', ui-monospace, monospace;
+    font-size: 0.84em;
+    white-space: nowrap;
+  }
 
-.skill-level
-  text-decoration: underline
+  .skills-grid {
+    display: grid;
+    gap: 0.45rem;
+  }
 
-.education-details
-  font-style: italic
+  .skills-grid p {
+    margin: 0;
+  }
 
-@media screen and (max-width: 1100px)
-  #exporting
-    position: static
-    flex-direction: row
-    // display: flex
-    justify-content: center
-    gap: .5rem
+  @media (max-width: 640px) {
+    .contact-info {
+      text-align: left;
+    }
+  }
 
-    margin: 0
-    margin-top: -.5rem
+  @media print {
+    :global(body) {
+      background: #ffffff;
+    }
 
-@media screen and (max-width: 660px)
-  #exporting
-    margin: 1.5em 0
-    font-size: .8rem
-    // justify-content: flex-start
-    display: block
+    .cv-topbar {
+      display: none;
+    }
 
-    a
-      display: inline-block
-      margin: .25em 0
+    .cv-shell {
+      padding: 0;
+    }
 
-@media screen and (max-width: 485px)
-  header
-    display: block
+    #my-cv {
+      max-inline-size: none;
+      padding: 0.2in 0.25in;
+    }
 
-    #name-position
-      margin-bottom: 2rem
+    h1 {
+      font-size: 22pt;
+    }
 
-@media screen
-  #my-cv
-    padding: 0 2rem
+    p,
+    .summary p {
+      font-size: 9.5pt;
+      line-height: 1.45;
+    }
 
-$link-color: var(--link-col)
-a
-  color: $link-color
+    section {
+      margin-block: 1rem;
+    }
 
-@media print
-  #exporting
-    display: none
-
-  a, a:visited
-    color: $link-color
-
-  #my-cv
-    margin: .1in .2in .1in .2in
-    max-width: unset
-
-  body, html
-    margin: 0
-    padding: 0
-
-  ul>li
-    margin-bottom: 0em
-
-  .technical
-    font-family: monospace
+    .experience-item {
+      margin-block-end: 0.85rem;
+      break-inside: avoid;
+    }
+  }
 </style>

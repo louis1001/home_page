@@ -1,33 +1,42 @@
 html
-    --background-col: rgb(19, 19, 22)
-    --main-col: rgb(219, 151, 95)
-    --sub-heading-col: rgb(199, 207, 212)
-    --sec-heading-col: rgb(170, 201, 241)
-    --sec-heading-darker-col: rgb(71, 120, 183)
-    --h4-col: rgb(124, 150, 195)
-    --link-col: rgb(100, 123, 224)
+    --background-col: #141312
+    --surface-col: #1d1b19
+    --border-col: rgba(245, 242, 236, 0.14)
+    --main-col: #e08e55
+    --ink-col: #f5f2ec
+    --sub-heading-col: #c7c1b8
+    --sec-heading-col: #f0b67f
+    --sec-heading-darker-col: #7c2d2d
+    --h4-col: #a8a29e
+    --link-col: #f0b67f
 
     // Spacing and radii
     --padding-sm: 8pt
     --padding-md: 12pt
     --padding-lg: 16pt
     --regular-radius: 8pt
-    --nav-bar-height: 50px
+    --nav-bar-height: 60px
 
-    // Glassmorphism
-    --glass-bg-col: rgba(255, 255, 255, 0.1)
-    --glass-border-col: rgba(255, 255, 255, 0.1)
-    --glass-blur-filter: blur(4px)
-    --glass-box-shadow: 0 4px 30px rgba(0, 0, 0, 0.1)
-    
+    // Subtle surface elevation
+    --glass-bg-col: rgba(29, 27, 25, 0.85)
+    --glass-border-col: rgba(245, 242, 236, 0.14)
+    --glass-blur-filter: blur(8px)
+    --glass-box-shadow: 0 8px 24px rgba(0, 0, 0, 0.28)
+
     position: relative
+
+*,
+*::before,
+*::after
+    box-sizing: border-box
 
 body
     background: var(--background-col)
-    color: var(--main-col)
+    color: var(--ink-col)
+    -webkit-font-smoothing: antialiased
 
 p
-    padding: .5em 0
+    padding: .4em 0
 
 a
     color: var(--link-col)
@@ -36,9 +45,16 @@ a
 a:visited
     color: var(--link-col)
 
-a:hover
+a:hover,
+a:focus-visible
     text-decoration: underline
+    text-underline-offset: 0.25em
+
+a:focus-visible
+    outline: 2px solid var(--main-col)
+    outline-offset: 3px
+    border-radius: 4px
 
 *::selection
-    background-color: rgb(56, 56, 56)
-    color: var(--main-col)
+    background-color: rgba(224, 142, 85, 0.28)
+    color: var(--ink-col)

@@ -1,61 +1,77 @@
-<nav>
-    <section id='nav-contents'>
-        <a id="my-name" href="/">louis1001</a>
-        <ul>
-            <li id="main-link"><a href="/">Main</a></li>
-            <li><a href="/cv">CV</a></li>
-            <!-- <li><a href="/work/innotest">My work</a></li> -->
-            <li><a href="/demo">Demos</a></li>
-            <li><a href="/interests">Interests</a></li>
-        </ul>
-    </section>
-</nav>
+<script lang="ts">
+    import { page } from '$app/state';
+
+    const isHome = $derived(page.url.pathname === '/');
+</script>
+
+<header class="site-header">
+    <div class="header-inner">
+        <a id="my-name" href="/" aria-current={isHome ? 'page' : undefined}>louis1001</a>
+        <nav aria-label="Primary">
+            <ul>
+                <li>
+                    <a href="https://sofuer.artesanal.dev">Services</a>
+                </li>
+                <li><a href="/cv">CV</a></li>
+                <li><a href="https://github.com/louis1001">GitHub</a></li>
+            </ul>
+        </nav>
+    </div>
+</header>
 
 <style lang='sass'>
-nav
-  height: 50px
+.site-header
+  position: sticky
+  top: 0
+  z-index: 50
+  background: rgba(20, 19, 18, 0.86)
+  backdrop-filter: blur(8px)
+  border-bottom: 1px solid rgba(245, 242, 236, 0.12)
 
-#nav-contents
-  position: fixed
-  left: 0
-  right: 0
-  height: 3em
+.header-inner
+  max-inline-size: 56rem
+  margin-inline: auto
+  padding: 0.9rem 1.25rem
   display: flex
   justify-content: space-between
   align-items: center
-  backdrop-filter: var(--glass-blur-filter)
-  background-color: var(--glass-bg-col)
-  border: 1px solid var(--glass-border-col)
-  box-shadow: var(--glass-box-shadow)
-  z-index: 998
-  margin: var(--padding-md) var(--padding-lg)
-  border-radius: var(--regular-radius)
+  gap: 1rem
 
-  ul
-    max-width: 1500px
-    display: flex
-    justify-content: flex-end
-    align-items: center
-    height: 50px
-    gap: 2em
-    margin-inline: 1em
+#my-name
+  flex-shrink: 0
+  white-space: nowrap
+  font-family: 'JetBrains Mono', ui-monospace, monospace
+  font-size: 0.98rem
+  font-weight: 500
+  color: var(--main-col)
+  text-decoration: none
 
-  #main-link
-    display: none
+nav
+  flex-shrink: 0
 
-  #my-name
-    font-family: 'Amaranth', sans-serif
-    color: var(--main-col)
-    padding-left: 10px
+ul
+  margin: 0
+  padding: 0
+  list-style: none
+  display: flex
+  align-items: center
+  gap: clamp(0.85rem, 0.5rem + 1.5vw, 1.75rem)
 
-@media screen and (max-width: 720px)
-  nav ul
-    gap: 1em
+ul a
+  display: inline-block
+  white-space: nowrap
+  padding-block: 0.25rem
+  font-size: 0.92rem
+  font-weight: 500
+  color: var(--ink-col)
+  text-decoration: none
 
-@media screen and (max-width: 340px)
-  #my-name
-    display: none
+ul a:visited
+  color: var(--ink-col)
 
-  nav ul #main-link
-    display: block
+ul a:hover,
+ul a:focus-visible
+  color: var(--main-col)
+  text-decoration: underline
+  text-underline-offset: 0.28em
 </style>

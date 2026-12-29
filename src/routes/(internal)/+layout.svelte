@@ -1,16 +1,15 @@
 <script lang="ts">
   import Footer from "$lib/components/global/footer.svelte";
   import NavBar from "$lib/components/global/nav_bar.svelte";
-
-  import Graphics from "$lib/components/global/p5/graphics.svelte";
 </script>
 
-<Graphics />
-<section id='internal-layout'>
+<div class="site-shell">
     <NavBar />
-    <slot></slot>
-</section>
-<Footer/>
+    <main id="internal-layout">
+        <slot></slot>
+    </main>
+    <Footer />
+</div>
 
 <svelte:head>
     <style lang='sass'>
@@ -22,6 +21,14 @@
 </svelte:head>
 
 <style lang='sass'>
+.site-shell
+    min-height: 100dvh
+    display: flex
+    flex-direction: column
+    background: radial-gradient(circle at 18% 12%, rgba(217, 119, 54, 0.11), transparent 42%), radial-gradient(circle at 82% 88%, rgba(124, 45, 45, 0.14), transparent 45%), var(--background-col)
+
 #internal-layout
-    min-height: calc(100vh - 1.5em)
+    flex: 1
+    display: flex
+    flex-direction: column
 </style>
