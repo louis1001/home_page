@@ -34,8 +34,11 @@
             <a class="btn-secondary" href="mailto:louis1001dev@gmail.com">
                 louis1001dev@gmail.com
             </a>
-            <a class="inline-link" href="/cv">Read CV</a>
-            <a class="inline-link" href="https://github.com/louis1001">GitHub</a>
+            <span class="secondary-links">
+                <a class="inline-link" href="/cv">Read CV</a>
+                <span class="sep" aria-hidden="true">&middot;</span>
+                <a class="inline-link" href="https://github.com/louis1001">GitHub</a>
+            </span>
         </div>
     </div>
 
@@ -160,6 +163,15 @@ h1#home-name
     border-color: rgba(224, 142, 85, 0.55)
     color: var(--main-col)
     text-decoration: none
+
+.secondary-links
+    display: inline-flex
+    align-items: center
+    gap: 0.7rem
+    white-space: nowrap
+
+.sep
+    color: var(--h4-col)
 
 .inline-link
     font-size: 0.94rem

@@ -63,12 +63,14 @@
           </div>
           <p>
             Design, build, and ship independent iOS applications on the App Store, including
-            <strong>Hangul Practice</strong> (native SwiftUI / SwiftData across 6 locales),
-            <strong>Thai Script Practice</strong> (native SwiftUI), and
-            <strong>Cobrita</strong> (local-first React Native / Expo with SQLite). Also partner
-            directly with founders and small web studios on App Store rejection unblocks,
-            StoreKit 2 / RevenueCat paywall integrations, hybrid native shells, and release
-            automation.
+            <a href="https://apps.apple.com/app/id6444682940"><strong>Hangul Practice</strong></a>
+            (native SwiftUI / SwiftData across 6 locales),
+            <a href="https://apps.apple.com/app/id6852180556"><strong>Thai Script Practice</strong></a>
+            (native SwiftUI), and
+            <a href="https://apps.apple.com/app/id6759926815"><strong>Cobrita</strong></a>
+            (local-first React Native / Expo with SQLite). Also partner directly with founders and
+            small web studios on App Store rejection unblocks, StoreKit 2 / RevenueCat paywall
+            integrations, hybrid native shells, and release automation.
           </p>
           <p class="stack">
             <strong>Stack:</strong>
