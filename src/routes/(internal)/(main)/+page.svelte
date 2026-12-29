@@ -31,8 +31,8 @@
             <a class="btn-primary" href="https://sofuer.artesanal.dev">
                 Work with me &rarr; Sofuer Artesanal
             </a>
-            <a class="btn-secondary" href="mailto:louis1001dev@gmail.com">
-                louis1001dev@gmail.com
+            <a class="btn-secondary" href="mailto:luis@artesanal.dev">
+                luis@artesanal.dev
             </a>
             <span class="secondary-links">
                 <a class="inline-link" href="/cv">Read CV</a>

@@ -30,7 +30,7 @@
 
       <address class="contact-info">
         <p>Nicaragua (CST / UTC-6)</p>
-        <p><a href="mailto:louis1001dev@gmail.com">louis1001dev@gmail.com</a></p>
+        <p><a href="mailto:luis@artesanal.dev">luis@artesanal.dev</a></p>
         <p><a href="https://sofuer.artesanal.dev">https://sofuer.artesanal.dev</a></p>
         <p><a href="https://louis1001.dev">https://louis1001.dev</a></p>
         <p>
